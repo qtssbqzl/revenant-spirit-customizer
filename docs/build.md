@@ -1,13 +1,24 @@
-# Build / 构建作者原生模块
+# Build / 基米包兼容版构建
 
-Windows x64、MSVC、CMake 3.21+。在仓库根执行：
+## DLL
 
-    cmake -S . -B build -A x64
-    cmake --build build --config Release
+Windows x64、MSVC、CMake 3.21+：
 
-CMake 通过固定提交引用 MinHook。已拥有该固定版本的本地 MinHook checkout 时，可附加 -DFETCHCONTENT_SOURCE_DIR_MINHOOK=<MinHook 本地目录> 避免再次下载。构建两个作者模块：build/Release/FamilySelectionBridge.dll 和 build/Release/RevenantFamilyVanillaSync.dll；仅启用 REVENANT_VANILLA_SYNC 目标。
+```powershell
+cmake -S . -B build -A x64
+cmake --build build --config Release
+```
 
-native/generated/ComboVariants.inc 是原版预览构建用的 133 条内部映射，data/variants.json 为该发布阶段的对应数据；内部表项不等于菜单中去重后的 124 个可选项。需要改变数据时两处保持一致。ComboSummon.cpp 根据原工作区历史保留原版预览源代码，撤销 12 月 21/25 对后续整合包的两次专属地址分支变更；不宣称不同编译环境能产生字节完全一致的 12 月 13 日二进制。
+输出 `build/Release/RevenantFamilyCombo.dll`。通过 FetchContent 固定 MinHook 版本，亦可指定 `-DFETCHCONTENT_SOURCE_DIR_MINHOOK=<本地同版本目录>`。本分支不定义 REVENANT_VANILLA_SYNC，不构建独立 ME3 Bridge。源代码与原 12 月 25 日构建使用的 ComboSummon.cpp 和 211 项 ComboVariants.inc 一致。
 
-完整试玩请先下载原 Release 并解压；把自编译两个 DLL 替换到包根 native/，勿替换第三方 RevenantFix.dll 或 Seamless Co-op 本体。profiles/ 的配置与脚本要放包根目录，ME3 和 mod 资源须按完整包的相对路径保留。此工程仅构建作者模块，并非所有游戏内容资产的生成工具；不把第三方预编译 DLL、游戏资源、存档、日志放进 Git。
-本次整理已在 Windows x64 / MSVC 19.51 / Visual Studio 18 环境实际配置、编译通过；未启动或重新实测游戏内行为。原 Release 下载包保持原 SHA-256。
+## 生成内容（单独进行）
+
+需要 PowerShell 7、对应版本的 Smithbox 工具目录（Andre.SoulsFormats.dll、Oodle DLL、NR paramdefs）、合法取得的游戏原始 regulation，以及 **基米包 2.8.2 Preview 8** 的基础 MOD 目录（包含 regulation.bin、script/talk/m10_00_00_00.talkesdbnd.dcx、msg/zhocn/menu_dlc01.msgbnd.dcx）。不要直接向游戏目录写入。
+
+```powershell
+pwsh -File tools/Build-KimiContent.ps1 -BaseMod "<Preview8-mod>" -GameRegulation "<vanilla-regulation.bin>" -Smithbox "<Smithbox目录>"
+```
+
+脚本基于历史构建步骤、原始 133 项名单与 211 项发布目标名单，生成至 `out/kimi-content/`。生成后逐条对照原选项 label、AI、spawnIds，再重建拼音分组菜单。用正确版本基底、DLL 和内容包配套测试后再分发。不要以 Preview 9 代替 Preview 8 声称复现原包。本次仅重新构建原生 DLL，并核对存档发布包；未用新版基底重新合成游戏资源，也未运行游戏。
+
+完整历史安装包中的内容 ZIP、原装 RevenantFix、游戏资产、整合包和存档未上传到源码分支。原发布包 SHA-256 见 release-sha256.txt。

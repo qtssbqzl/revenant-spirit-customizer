@@ -1,37 +1,28 @@
-# Revenant Spirit Customizer — Vanilla & Co-op Preview
-# 黑夜君临 · 复仇者家人自定义（原版 ME3）
+# 复仇者骨灰自定义 · 基米包兼容版
 
-在《艾尔登法环 黑夜君临》原版游戏中自定义复仇者的三个召唤位置：海伦、弗雷德里克、塞巴斯蒂安。中文菜单共 124 个可选召唤变体，支持拼音首字母分组、恢复原版家人，以及私房联机各玩家各自选择和显示。
+这是 `kimi-compat` 独立维护分支。
 
-**适用版本：Nightreign 1.03.3，ME3 0.10.1，Windows x64。** 此仓库维护原版 ME3 预览分支，不是基米包 1.3/1.4/1.41，也不支持官方匹配。请备份存档。
+当前快照：**1.41-jimibao**（原发布包内部版本名 1.3 · 基米包 2.8.2 Preview 8，2026-12-25）。
 
-## 下载与安装
+- 200 个可选骨灰头目变体，另可恢复原版家人；三个独立召唤槽。
+- 拼音分组、原有选择编号保持不变。
+- 适配 Preview 8 原装 RevenantFix 的家人齐聚清理入口。
+- 原版 ME3 用户请使用 [main 分支](https://github.com/qtssbqzl/revenant-spirit-customizer/tree/main) 和 [原版 Release](https://github.com/qtssbqzl/revenant-spirit-customizer/releases/tag/vanilla-coop-preview)，本分支不适用于该安装方式。
 
-从 [Vanilla & Co-op Preview Release](https://github.com/qtssbqzl/revenant-spirit-customizer/releases/tag/vanilla-coop-preview) 下载完整 ZIP；main 是源码，不是可直接启动的游戏安装包。
+## 使用
 
-1. 完整解压 ZIP，打开 Steam，退出运行中的游戏。
-2. 离线双击 Launch-Revenant-Family.cmd（使用 RevenantSpiritsTest.sl2 存档）。
-3. 私房联机须另装兼容的 [Seamless Co-op](https://www.nexusmods.com/eldenringnightreign/mods/3)，将自己的 nrsc.dll 和所需配置放在 native，队友用相同包，再运行 Launch-Revenant-Family-Coop.cmd（使用 RevenantSpiritsCoop.sl2 存档）。不进入官方匹配。
-4. 圆桌进入角色选择 → 复仇者家人自定义，各自选择三个位置。如同伴数据在召唤发生时不可用，会回退到默认条目。
+原发布包文件名为 `Revenant-Spirit-Customizer-1.41-jimibao.zip`。已持有此包的玩家：在基米包内停用旧内容 MOD 和旧 DLL，导入新内容 ZIP 与 `RevenantFamilyCombo.dll`，内容包放在基础整合包下方；联机各端应使用相同版本。详见 [安装说明](docs/install-zh-CN.txt)。
 
-原发布为 Preview；作者后续反馈多人实测正常，但并非所有组合和更新版本皆已验证。ME3 文档：[me3.help](https://me3.help/)。
+此分支记录作者源码、名单、内容生成脚本及原发布包校验和；不复制整个基米包、不将原始/整合游戏资源或第三方二进制直接纳入源码仓库。内容生成需要玩家自行准备合法获取的对应版本基底与工具。
 
-[原版预览召唤目录](docs/summon-catalog-zh-CN.txt) · [离线说明](docs/offline-install-zh-CN.txt) · [开发构建](docs/build.md) · [原包 SHA-256](docs/release-sha256.txt)
+## 目录
 
-源码快照标签：vanilla-coop-preview-source（保留原有 Release 标签和 ZIP，不覆盖历史）。
+- `native/`：兼容 DLL 源码与 211 项内部映射（包括隐藏条目与重复变体）。
+- `data/`：对应召唤名单。
+- `tools/`：内容构建脚本和基表。
+- `docs/`：构建、安装、召唤目录、校验和。
+- `third-party/`：第三方依赖许可与声明。
 
-## 工程目录
+[构建说明](docs/build.md) · [头目目录](docs/summon-catalog-zh-CN.txt) · [发布包校验和](docs/release-sha256.txt)
 
-    native/          FamilySelectionBridge / VanillaSync 的作者 C++ 源码
-    native/generated/ 原版预览映射表
-    data/            原版候选/三槽映射数据
-    profiles/        ME3 配置和启动脚本（用于完整发布包）
-    docs/            构建、安装、召唤清单
-    third-party/     第三方许可与来源说明
-    CMakeLists.txt
-
-只将本项目的可维护源文件放入仓库；完整修改后资源和预编译文件继续存在原 Release。MinHook、ME3 与 RevenantFix 是第三方项目，保留其许可；游戏及原资源权利归原权利人。作者源码未另行指定开源许可证，不代替第三方授权。
-
-## English
-
-A vanilla-game ME3 mod for Nightreign 1.03.3 with 124 Chinese-menu summon choices across three independent slots, pinyin grouping, offline use and private Seamless Co-op preview synchronization. Download the original release to play. This repository exposes the author-maintained code and vanilla data, without republishing entire game files or the modpack-specific newer edition.
+原发布时编译、参数和压缩包校验通过；游戏内召唤、家人齐聚和联机仍待实测。Preview 9 与后续版本不在此次发布的兼容性声明内。

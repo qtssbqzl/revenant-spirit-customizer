@@ -376,7 +376,23 @@ void InstallReunionFix() {
     constexpr uint8_t updatedTickRead[]{0x8b, 0x1d, 0x41, 0xb4, 0xe9, 0x00, 0x83, 0xc3, 0x1e};
     constexpr uint8_t updatedContextRead[]{0x48, 0x83, 0xec, 0x38, 0x8b, 0x0d, 0x76, 0x1d, 0xf0, 0x00};
     uint8_t* scheduler = nullptr;
-    if (matches(reinterpret_cast<void*>(originalFix + 0x6ebe0), prologue) &&
+    constexpr uint8_t preview6TickRead[]{0x8b, 0x1d, 0x31, 0x41, 0xf0, 0x00, 0x83, 0xc3, 0x1e};
+    constexpr uint8_t preview6ContextRead[]{0x48, 0x83, 0xec, 0x38, 0x8b, 0x0d, 0x66, 0x2a, 0xf7, 0x00};
+    constexpr uint8_t preview8TickRead[]{0x8b, 0x1d, 0xd1, 0x53, 0xf0, 0x00, 0x83, 0xc3, 0x1e};
+    constexpr uint8_t preview8ContextRead[]{0x48, 0x83, 0xec, 0x38, 0x8b, 0x0d, 0xc6, 0x41, 0xf7, 0x00};
+    if (matches(reinterpret_cast<void*>(originalFix + 0x7ba80), prologue) &&
+        matches(reinterpret_cast<void*>(originalFix + 0x7bb3d), preview8TickRead) &&
+        matches(reinterpret_cast<void*>(originalFix + 0x27c90), preview8ContextRead)) {
+        scheduler = reinterpret_cast<uint8_t*>(originalFix + 0x7ba80);
+        reunionContextGetter = 0x27c90;
+        reunionUpdateTick = 0xf80f14;
+    } else if (matches(reinterpret_cast<void*>(originalFix + 0x79d30), prologue) &&
+        matches(reinterpret_cast<void*>(originalFix + 0x79ded), preview6TickRead) &&
+        matches(reinterpret_cast<void*>(originalFix + 0x263e0), preview6ContextRead)) {
+        scheduler = reinterpret_cast<uint8_t*>(originalFix + 0x79d30);
+        reunionContextGetter = 0x263e0;
+        reunionUpdateTick = 0xf7df24;
+    } else if (matches(reinterpret_cast<void*>(originalFix + 0x6ebe0), prologue) &&
         matches(reinterpret_cast<void*>(originalFix + 0x6ec9d), updatedTickRead) &&
         matches(reinterpret_cast<void*>(originalFix + 0x21ff0), updatedContextRead)) {
         scheduler = reinterpret_cast<uint8_t*>(originalFix + 0x6ebe0);

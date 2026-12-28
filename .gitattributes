@@ -4,3 +4,12 @@ native/Bridge.cpp -text whitespace=cr-at-eol,-blank-at-eof
 profiles/*.cmd -text whitespace=cr-at-eol,-blank-at-eof
 profiles/*.me3 -text whitespace=cr-at-eol,-blank-at-eof
 third-party/*LICENSE* -text whitespace=cr-at-eol
+
+# Preserve the archived source scripts and release catalog verbatim.
+native/ComboSummon.cpp -text whitespace=cr-at-eol
+native/generated/ComboVariants.inc -text whitespace=cr-at-eol
+data/variants.json -text whitespace=cr-at-eol
+tools/content/*.ps1 -text whitespace=cr-at-eol,-blank-at-eof
+tools/content/isolated-clean-roster/variants.json -text whitespace=cr-at-eol
+docs/install-zh-CN.txt -text whitespace=cr-at-eol
+docs/summon-catalog-zh-CN.txt -text whitespace=cr-at-eol

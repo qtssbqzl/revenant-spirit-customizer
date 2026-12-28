@@ -1,6 +1,7 @@
 # Third-party notices / 第三方许可
 
-- MinHook: https://github.com/TsudaKageyu/minhook (pinned c3fcafdc10146beb5919319d0683e44e3c30d537). See MinHook-LICENSE.txt. The repo uses FetchContent and does not redistribute its compiled binaries in main.
-- RevenantFix: original MIT license by RogoShum included as RevenantFix-LICENSE.txt; the binary from the original release is a third-party dependency, not authored here.
-- ME3: https://github.com/garyttierney/me3 ; original release bundles ME3, whose MIT/Apache licenses are included here. No loader binaries in main.
-- Seamless Co-op: obtain separately from the original author; not included in this source repository.
+- MinHook: https://github.com/TsudaKageyu/minhook (pinned c3fcafdc10146beb5919319d0683e44e3c30d537). See MinHook-LICENSE.txt. CMake obtains the source separately.
+- RevenantFix: original MIT license by RogoShum included as RevenantFix-LICENSE.txt. The compatible original DLL comes from the user's base modpack. Do not replace or redistribute it as an authored module.
+- ME3 and Seamless Co-op: not required as separately bundled dependencies of this source snapshot. The historical ME3 license texts are retained from the parent for reference.
+- Smithbox / Andre.SoulsFormats and Oodle: external tools supplied locally by the user; not included.
+- Base modpack and game: obtain independently. This branch does not publish a copy of base game data, base modpack, or their binaries.
