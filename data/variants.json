@@ -1,0 +1,1994 @@
+[
+  {
+    "label": "尊腐骑士 · 大空洞下城 · 红眼 · 镰刀",
+    "npc": 38001120,
+    "ai": 38001000,
+    "maps": [],
+    "verified": true,
+    "spawnIds": [
+      38009600,
+      38009601,
+      38009602
+    ]
+  },
+  {
+    "label": "神皮贵族 · 第二夜守夜 · 神皮双人组",
+    "npc": 35700010,
+    "ai": 35700010,
+    "maps": [],
+    "verified": true,
+    "spawnIds": [
+      35709600,
+      35709601,
+      35709602
+    ]
+  },
+  {
+    "label": "铃珠猎人 · 主城下水道 · 红眼",
+    "npc": 31000030,
+    "ai": 31000030,
+    "maps": [],
+    "verified": true,
+    "spawnIds": [
+      31009600,
+      31009601,
+      31009602
+    ]
+  },
+  {
+    "label": "神兽战士 · 大空洞东侧地下要塞 · 冰",
+    "npc": 52501310,
+    "ai": 52501010,
+    "maps": [],
+    "verified": true,
+    "spawnIds": [
+      52509600,
+      52509601,
+      52509602
+    ]
+  },
+  {
+    "label": "恶兆王蒙葛特 （守夜头目）",
+    "sourceLabel": "Morgott (Night Boss)",
+    "npc": 21300510,
+    "ai": 21300500,
+    "maps": [
+      "m48_40_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      21309600,
+      21309601,
+      21309602
+    ]
+  },
+  {
+    "label": "恶兆之子 · 剑 （铁匠村·组合头目）",
+    "sourceLabel": "Omen - Sword (Blacksmith Group Boss)",
+    "npc": 21400040,
+    "ai": 21400040,
+    "maps": [
+      "m50_10_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      21409600,
+      21409601,
+      21409602
+    ]
+  },
+  {
+    "label": "恶兆之子 （封印监牢）",
+    "sourceLabel": "Omen (Evergaol)",
+    "npc": 21400210,
+    "ai": 21400020,
+    "maps": [
+      "m46_50_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      21409603,
+      21409604,
+      21409605
+    ]
+  },
+  {
+    "label": "恶兆之子 · 斧 （铁匠村·组合头目）",
+    "sourceLabel": "Omen - Axe (Blacksmith Group Boss)",
+    "npc": 21401040,
+    "ai": 21401030,
+    "maps": [
+      "m50_10_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      21409606,
+      21409607,
+      21409608
+    ]
+  },
+  {
+    "label": "巨型睡眠蟹 （大教堂·组合头目）",
+    "sourceLabel": "Giant Sleep Crab (Great Church Group Boss)",
+    "npc": 22740030,
+    "ai": 22740010,
+    "maps": [
+      "m52_45_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      22749600,
+      22749601,
+      22749602
+    ]
+  },
+  {
+    "label": "熔炉骑士 （守夜头目）",
+    "sourceLabel": "Crucible Knight (Night Boss)",
+    "npc": 25000020,
+    "ai": 25000020,
+    "maps": [
+      "m49_25_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      25009600,
+      25009601,
+      25009602
+    ]
+  },
+  {
+    "label": "熔炉骑士 （封印监牢 · 剑）",
+    "sourceLabel": "Crucible Knight (Evergaol, Sword)",
+    "npc": 25000030,
+    "ai": 25000010,
+    "maps": [
+      "m46_70_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      25009603,
+      25009604,
+      25009605
+    ]
+  },
+  {
+    "label": "熔炉骑士 · 剑 （废墟·组合头目）",
+    "sourceLabel": "Crucible Knight - Sword (Ruins Group Boss)",
+    "npc": 25000110,
+    "ai": 25000110,
+    "maps": [
+      "m52_57_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      25009606,
+      25009607,
+      25009608
+    ]
+  },
+  {
+    "label": "熔炉骑士 （封印监牢 · 树矛）",
+    "sourceLabel": "Crucible Knight (Evergaol, Treespear)",
+    "npc": 25001020,
+    "ai": 25001010,
+    "maps": [
+      "m46_70_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      25009609,
+      25009610,
+      25009611
+    ]
+  },
+  {
+    "label": "熔炉骑士 · 矛 （废墟·组合头目）",
+    "sourceLabel": "Crucible Knight - Spear (Ruins Group Boss)",
+    "npc": 25001040,
+    "ai": 25001030,
+    "maps": [
+      "m52_57_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      25009612,
+      25009613,
+      25009614
+    ]
+  },
+  {
+    "label": "失乡骑士 （封印监牢 · 盾）",
+    "sourceLabel": "Banished Knight (Evergaol, Shield)",
+    "npc": 30100190,
+    "ai": 30100010,
+    "maps": [
+      "m46_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      30109600,
+      30109601,
+      30109602
+    ]
+  },
+  {
+    "label": "失乡骑士 （封印监牢 · 双剑）",
+    "sourceLabel": "Banished Knight (Evergaol, Dual Swords)",
+    "npc": 30101110,
+    "ai": 30101010,
+    "maps": [
+      "m46_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      30109603,
+      30109604,
+      30109605
+    ]
+  },
+  {
+    "label": "失乡骑士 （封印监牢 · 戟）",
+    "sourceLabel": "Banished Knight (Evergaol, Halberd)",
+    "npc": 30102130,
+    "ai": 30102010,
+    "maps": [
+      "m46_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      30109606,
+      30109607,
+      30109608
+    ]
+  },
+  {
+    "label": "异乡士兵的指挥官 （守夜头目）",
+    "sourceLabel": "Outland Commander (Night Boss)",
+    "npc": 30500010,
+    "ai": 30500000,
+    "maps": [
+      "m49_26_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      30509600,
+      30509601,
+      30509602
+    ]
+  },
+  {
+    "label": "战场指挥官 （守夜头目）",
+    "sourceLabel": "Battlefield Commander (Night Boss)",
+    "npc": 30500110,
+    "ai": 30500000,
+    "maps": [
+      "m49_27_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      30509603,
+      30509604,
+      30509605
+    ]
+  },
+  {
+    "label": "铃珠猎人 （野外头目） · 行为编号 31000020",
+    "sourceLabel": "Bell Bearing Hunter (Field Boss) · AI 31000020",
+    "npc": 31000010,
+    "ai": 31000020,
+    "maps": [
+      "m46_56_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      31009603,
+      31009604,
+      31009605
+    ]
+  },
+  {
+    "label": "铃珠猎人 （守夜头目）",
+    "sourceLabel": "Bell Bearing Hunter (Night Boss)",
+    "npc": 31000020,
+    "ai": 31000010,
+    "maps": [
+      "m49_24_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      31009606,
+      31009607,
+      31009608
+    ]
+  },
+  {
+    "label": "黑夜骑兵 （守夜头目 · 关刀）",
+    "sourceLabel": "Night's Cavalry (Night Boss; Glaive)",
+    "npc": 31500020,
+    "ai": 31500010,
+    "maps": [
+      "m49_28_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      31509600,
+      31509601,
+      31509602
+    ]
+  },
+  {
+    "label": "黑夜骑兵 （守夜头目 · 连枷）",
+    "sourceLabel": "Night's Cavalry (Night Boss; Flail)",
+    "npc": 31501020,
+    "ai": 31501010,
+    "maps": [
+      "m49_28_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      31509603,
+      31509604,
+      31509605
+    ]
+  },
+  {
+    "label": "送葬马 （野外头目）",
+    "sourceLabel": "Funeral Steed (Field Boss)",
+    "npc": 31600010,
+    "ai": 31600000,
+    "maps": [
+      "m46_57_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      31609600,
+      31609601,
+      31609602
+    ]
+  },
+  {
+    "label": "送葬马 （守夜头目）",
+    "sourceLabel": "Funeral Steed (Night Boss)",
+    "npc": 31600020,
+    "ai": 31600010,
+    "maps": [
+      "m49_28_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      31609603,
+      31609604,
+      31609605
+    ]
+  },
+  {
+    "label": "白金之子弓箭手 （雪山废墟头目）",
+    "sourceLabel": "Albinauric Archer (Mountaintop Ruins Boss)",
+    "npc": 31700020,
+    "ai": 31700010,
+    "maps": [
+      "m60_42_38_10"
+    ],
+    "verified": false,
+    "spawnIds": [
+      31709600,
+      31709601,
+      31709602
+    ]
+  },
+  {
+    "label": "白金之子弓箭手 （废墟头目） · 行为编号 31700020",
+    "sourceLabel": "Albinauric Archer (Ruins Boss) · AI 31700020",
+    "npc": 31700040,
+    "ai": 31700020,
+    "maps": [
+      "m34_10_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      31709603,
+      31709604,
+      31709605
+    ]
+  },
+  {
+    "label": "白金之子弓箭手 （废墟头目） · 行为编号 31700010",
+    "sourceLabel": "Albinauric Archer (Ruins Boss) · AI 31700010",
+    "npc": 31700040,
+    "ai": 31700010,
+    "maps": [
+      "m34_10_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      31709606,
+      31709607,
+      31709608
+    ]
+  },
+  {
+    "label": "白金之子弓箭手的狼 （雪山废墟头目）",
+    "sourceLabel": "Albinauric Archer's Wolf (Mountaintop Ruins Boss)",
+    "npc": 31800020,
+    "ai": 31800010,
+    "maps": [
+      "m60_42_38_10"
+    ],
+    "verified": false,
+    "spawnIds": [
+      31809600,
+      31809601,
+      31809602
+    ]
+  },
+  {
+    "label": "白金之子弓箭手的狼 （废墟头目） · 行为编号 31800020",
+    "sourceLabel": "Albinauric Archer's Wolf (Ruins Boss) · AI 31800020",
+    "npc": 31800030,
+    "ai": 31800020,
+    "maps": [
+      "m34_10_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      31809603,
+      31809604,
+      31809605
+    ]
+  },
+  {
+    "label": "白金之子弓箭手的狼 （废墟头目） · 行为编号 31800010",
+    "sourceLabel": "Albinauric Archer's Wolf (Ruins Boss) · AI 31800010",
+    "npc": 31800030,
+    "ai": 31800010,
+    "maps": [
+      "m34_10_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      31809606,
+      31809607,
+      31809608
+    ]
+  },
+  {
+    "label": "英雄的红狼 （废墟头目）",
+    "sourceLabel": "Red Wolf of the Champion (Ruins Boss)",
+    "npc": 31810040,
+    "ai": 31810030,
+    "maps": [
+      "m52_55_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      31819600,
+      31819601,
+      31819602
+    ]
+  },
+  {
+    "label": "癫火流浪民族 （沼泽·组合头目）",
+    "sourceLabel": "Frenzied Nomad (Marsh Group Boss)",
+    "npc": 32010010,
+    "ai": 32010010,
+    "maps": [
+      "m50_05_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      32019600,
+      32019601,
+      32019602
+    ]
+  },
+  {
+    "label": "龙装大树守卫 （守夜头目）",
+    "sourceLabel": "Draconic Tree Sentinel (Night Boss)",
+    "npc": 32500110,
+    "ai": 32500500,
+    "maps": [
+      "m48_50_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      32509600,
+      32509601,
+      32509602
+    ]
+  },
+  {
+    "label": "大树守卫 （野外头目）",
+    "sourceLabel": "Tree Sentinel (Field Boss)",
+    "npc": 32510020,
+    "ai": 32510010,
+    "maps": [
+      "m46_53_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      32519600,
+      32519601,
+      32519602
+    ]
+  },
+  {
+    "label": "大树守卫 （守夜头目）",
+    "sourceLabel": "Tree Sentinel (Night Boss)",
+    "npc": 32510110,
+    "ai": 32510500,
+    "maps": [
+      "m48_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      32519603,
+      32519604,
+      32519605
+    ]
+  },
+  {
+    "label": "卡利亚骑士 （野外头目） · 行为编号 32520010",
+    "sourceLabel": "Royal Carian Knight (Field Boss) · AI 32520010",
+    "npc": 32520010,
+    "ai": 32520010,
+    "maps": [
+      "m60_42_37_50",
+      "m60_42_37_60"
+    ],
+    "verified": false,
+    "spawnIds": [
+      32529600,
+      32529601,
+      32529602
+    ]
+  },
+  {
+    "label": "诺克斯修士 （封印监牢）",
+    "sourceLabel": "Nox Monk (Evergaol)",
+    "npc": 33000020,
+    "ai": 33000010,
+    "maps": [
+      "m46_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      33009600,
+      33009601,
+      33009602
+    ]
+  },
+  {
+    "label": "诺克斯剑士 （封印监牢）",
+    "sourceLabel": "Nox Swordstress (Evergaol)",
+    "npc": 33001020,
+    "ai": 33100010,
+    "maps": [
+      "m46_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      33009603,
+      33009604,
+      33009605
+    ]
+  },
+  {
+    "label": "仿身泪滴 · 山妖 （大教堂·组合头目）",
+    "sourceLabel": "Mimic Tear - Troll (Great Church Group Boss)",
+    "npc": 33201110,
+    "ai": 33200020,
+    "maps": [
+      "m52_46_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      33209600,
+      33209601,
+      33209602
+    ]
+  },
+  {
+    "label": "结晶人 （封印监牢 · 环刃）",
+    "sourceLabel": "Crystalian (Evergaol, Ringblade)",
+    "npc": 33500010,
+    "ai": 33500910,
+    "maps": [
+      "m46_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      33509600,
+      33509601,
+      33509602
+    ]
+  },
+  {
+    "label": "结晶人 （封印监牢 · 矛）",
+    "sourceLabel": "Crystalian (Evergaol, Spear)",
+    "npc": 33501010,
+    "ai": 33501910,
+    "maps": [
+      "m46_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      33509603,
+      33509604,
+      33509605
+    ]
+  },
+  {
+    "label": "结晶人 （封印监牢 · 法杖）",
+    "sourceLabel": "Crystalian (Evergaol, Staff)",
+    "npc": 33502010,
+    "ai": 33502910,
+    "maps": [
+      "m46_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      33509606,
+      33509607,
+      33509608
+    ]
+  },
+  {
+    "label": "祖灵之民 · 斧 （铁匠村·组合头目）",
+    "sourceLabel": "Ancestral Follower - Axe (Blacksmith Group Boss)",
+    "npc": 33600010,
+    "ai": 33600010,
+    "maps": [
+      "m50_11_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      33609600,
+      33609601,
+      33609602
+    ]
+  },
+  {
+    "label": "祖灵之民 · 弓 （铁匠村·组合头目）",
+    "sourceLabel": "Ancestral Follower - Archer (Blacksmith Group Boss)",
+    "npc": 33600510,
+    "ai": 33600530,
+    "maps": [
+      "m50_11_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      33609603,
+      33609604,
+      33609605
+    ]
+  },
+  {
+    "label": "祖灵之民 · 锤 （铁匠村·组合头目）",
+    "sourceLabel": "Ancestral Follower - Hammer (Blacksmith Group Boss)",
+    "npc": 33601010,
+    "ai": 33601010,
+    "maps": [
+      "m50_11_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      33609606,
+      33609607,
+      33609608
+    ]
+  },
+  {
+    "label": "祖灵之民 · 大斧 （铁匠村·组合头目）",
+    "sourceLabel": "Ancestral Follower - Greataxe (Blacksmith Group Boss)",
+    "npc": 33602010,
+    "ai": 33602010,
+    "maps": [
+      "m50_11_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      33609609,
+      33609610,
+      33609611
+    ]
+  },
+  {
+    "label": "祖灵之民祭司 （铁匠村·组合头目）",
+    "sourceLabel": "Ancestral Follower Shaman (Blacksmith Group Boss)",
+    "npc": 33700010,
+    "ai": 33700010,
+    "maps": [
+      "m50_11_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      33709600,
+      33709601,
+      33709602
+    ]
+  },
+  {
+    "label": "守墓斗士 · 大斧 （铁匠村·组合头目）",
+    "sourceLabel": "Grave Warden Duelist - Greataxe (Blacksmith Group Boss)",
+    "npc": 34000110,
+    "ai": 34000010,
+    "maps": [
+      "m50_11_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      34009600,
+      34009601,
+      34009602
+    ]
+  },
+  {
+    "label": "守墓斗士 （封印监牢）",
+    "sourceLabel": "Grave Warden Duelist (Evergaol)",
+    "npc": 34001010,
+    "ai": 34001010,
+    "maps": [
+      "m46_50_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      34009603,
+      34009604,
+      34009605
+    ]
+  },
+  {
+    "label": "守墓斗士 · 双锤 （铁匠村·组合头目）",
+    "sourceLabel": "Grave Warden Duelist - Hammers (Blacksmith Group Boss)",
+    "npc": 34001110,
+    "ai": 34001020,
+    "maps": [
+      "m50_11_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      34009606,
+      34009607,
+      34009608
+    ]
+  },
+  {
+    "label": "混种 （封印监牢）",
+    "sourceLabel": "Misbegotten (Evergaol)",
+    "npc": 34500040,
+    "ai": 34500020,
+    "maps": [
+      "m46_50_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      34509600,
+      34509601,
+      34509602
+    ]
+  },
+  {
+    "label": "混种 （封印监牢 · 有翼）",
+    "sourceLabel": "Misbegotten (Evergaol, Winged)",
+    "npc": 34501040,
+    "ai": 34501020,
+    "maps": [
+      "m46_50_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      34509603,
+      34509604,
+      34509605
+    ]
+  },
+  {
+    "label": "有鳞混种 （封印监牢）",
+    "sourceLabel": "Scaly Misbegotten (Evergaol)",
+    "npc": 34510040,
+    "ai": 34510030,
+    "maps": [
+      "m46_50_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      34519600,
+      34519601,
+      34519602
+    ]
+  },
+  {
+    "label": "鲜血贵族 （沼泽·组合头目）",
+    "sourceLabel": "Sanguine Noble (Marsh Group Boss)",
+    "npc": 35500040,
+    "ai": 35500010,
+    "maps": [
+      "m50_06_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      35509600,
+      35509601,
+      35509602
+    ]
+  },
+  {
+    "label": "神皮使徒 （守夜·双人组） · 行为编号 35600120",
+    "sourceLabel": "Godskin Apostle (Duo Night Boss) · AI 35600120",
+    "npc": 35600010,
+    "ai": 35600120,
+    "maps": [
+      "m48_80_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      35609600,
+      35609601,
+      35609602
+    ]
+  },
+  {
+    "label": "神皮使徒 （守夜·双人组） · 行为编号 35600020",
+    "sourceLabel": "Godskin Apostle (Duo Night Boss) · AI 35600020",
+    "npc": 35600010,
+    "ai": 35600020,
+    "maps": [
+      "m48_70_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      35609603,
+      35609604,
+      35609605
+    ]
+  },
+  {
+    "label": "神皮使徒 （封印监牢）",
+    "sourceLabel": "Godskin Apostle (Evergaol)",
+    "npc": 35600020,
+    "ai": 35600010,
+    "maps": [
+      "m46_70_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      35609606,
+      35609607,
+      35609608
+    ]
+  },
+  {
+    "label": "神皮使徒 （西侧地下要塞·组合头目）",
+    "sourceLabel": "Godskin Apostle (Western Underground Fort Group Boss)",
+    "npc": 35600050,
+    "ai": 35600130,
+    "maps": [
+      "m53_51_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      35609609,
+      35609610,
+      35609611
+    ]
+  },
+  {
+    "label": "神皮使徒 （最古老的封印监牢）",
+    "sourceLabel": "Godskin Apostle (The Oldest Gaol)",
+    "npc": 35600110,
+    "ai": 35600110,
+    "maps": [
+      "m46_80_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      35609612,
+      35609613,
+      35609614
+    ]
+  },
+  {
+    "label": "神皮贵族 （封印监牢）",
+    "sourceLabel": "Godskin Noble (Evergaol)",
+    "npc": 35700020,
+    "ai": 35700010,
+    "maps": [
+      "m46_70_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      35709603,
+      35709604,
+      35709605
+    ]
+  },
+  {
+    "label": "神皮贵族 （西侧地下要塞·组合头目）",
+    "sourceLabel": "Godskin Noble (Western Underground Fort Group Boss)",
+    "npc": 35700050,
+    "ai": 35700130,
+    "maps": [
+      "m53_51_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      35709606,
+      35709607,
+      35709608
+    ]
+  },
+  {
+    "label": "神皮贵族 （最古老的封印监牢）",
+    "sourceLabel": "Godskin Noble (The Oldest Gaol)",
+    "npc": 35700110,
+    "ai": 35700110,
+    "maps": [
+      "m46_80_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      35709609,
+      35709610,
+      35709611
+    ]
+  },
+  {
+    "label": "白王 （封印监牢）",
+    "sourceLabel": "Alabaster Lord (Evergaol)",
+    "npc": 36000020,
+    "ai": 36000010,
+    "maps": [
+      "m46_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      36009600,
+      36009601,
+      36009602
+    ]
+  },
+  {
+    "label": "黑王 （封印监牢）",
+    "sourceLabel": "Onyx Lord (Evergaol)",
+    "npc": 36001020,
+    "ai": 36001020,
+    "maps": [
+      "m46_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      36009603,
+      36009604,
+      36009605
+    ]
+  },
+  {
+    "label": "辉石魔法师 （要塞头目） · 行为编号 37020010",
+    "sourceLabel": "Glintstone Sorcerer (Fort Boss) · AI 37020010",
+    "npc": 37020030,
+    "ai": 37020010,
+    "maps": [
+      "m30_30_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      37029600,
+      37029601,
+      37029602
+    ]
+  },
+  {
+    "label": "尊腐骑士 · 矛 （沼泽头目）",
+    "sourceLabel": "Cleanrot Knight - Spear (Marsh Boss)",
+    "npc": 38000010,
+    "ai": 38000020,
+    "maps": [
+      "m50_04_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      38009603,
+      38009604,
+      38009605
+    ]
+  },
+  {
+    "label": "腐败眷属 （沼泽·组合头目） · 变体 38100020",
+    "sourceLabel": "Kindred of Rot (Marsh Group Boss)",
+    "npc": 38100020,
+    "ai": 38100020,
+    "maps": [
+      "m50_00_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      38109600,
+      38109601,
+      38109602
+    ]
+  },
+  {
+    "label": "腐败眷属 （沼泽·组合头目） · 变体 38102020",
+    "sourceLabel": "Kindred of Rot (Marsh Group Boss)",
+    "npc": 38102020,
+    "ai": 38100020,
+    "maps": [
+      "m50_00_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      38109603,
+      38109604,
+      38109605
+    ]
+  },
+  {
+    "label": "黑焰习武修士 · 钉锤 （铁匠村·组合头目）",
+    "sourceLabel": "Blackflame Monk - Mace (Blacksmith Group Boss)",
+    "npc": 39010020,
+    "ai": 39010030,
+    "maps": [
+      "m50_11_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      39019600,
+      39019601,
+      39019602
+    ]
+  },
+  {
+    "label": "黑焰习武修士 · 剑 （铁匠村·组合头目）",
+    "sourceLabel": "Blackflame Monk - Sword (Blacksmith Group Boss)",
+    "npc": 39011020,
+    "ai": 39011030,
+    "maps": [
+      "m50_11_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      39019603,
+      39019604,
+      39019605
+    ]
+  },
+  {
+    "label": "法姆·亚兹拉的兽人 （封印监牢 · 大砍刀）",
+    "sourceLabel": "Azula Beastman (Evergaol, Cleaver)",
+    "npc": 39701110,
+    "ai": 39701010,
+    "maps": [
+      "m46_50_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      39709600,
+      39709601,
+      39709602
+    ]
+  },
+  {
+    "label": "法姆·亚兹拉的兽人 （废墟头目） · 行为编号 39701000",
+    "sourceLabel": "Azula Beastman (Ruins Boss) · AI 39701000",
+    "npc": 39701120,
+    "ai": 39701000,
+    "maps": [
+      "m34_20_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      39709603,
+      39709604,
+      39709605
+    ]
+  },
+  {
+    "label": "法姆·亚兹拉的兽人 （废墟头目） · 行为编号 39701030",
+    "sourceLabel": "Azula Beastman (Ruins Boss) · AI 39701030",
+    "npc": 39701120,
+    "ai": 39701030,
+    "maps": [
+      "m34_30_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      39709606,
+      39709607,
+      39709608
+    ]
+  },
+  {
+    "label": "法姆·亚兹拉的兽人 （封印监牢 · 盾）",
+    "sourceLabel": "Azula Beastman (Evergaol, Shield)",
+    "npc": 39702310,
+    "ai": 39702010,
+    "maps": [
+      "m46_50_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      39709609,
+      39709610,
+      39709611
+    ]
+  },
+  {
+    "label": "法姆·亚兹拉的兽人 （封印监牢 · 曲剑）",
+    "sourceLabel": "Azula Beastman (Evergaol, Curved Sword)",
+    "npc": 39703010,
+    "ai": 39703010,
+    "maps": [
+      "m46_50_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      39709612,
+      39709613,
+      39709614
+    ]
+  },
+  {
+    "label": "王室幽魂 （守夜头目）",
+    "sourceLabel": "Royal Revenant (Night Boss)",
+    "npc": 40210020,
+    "ai": 40210010,
+    "maps": [
+      "m49_30_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      40219600,
+      40219601,
+      40219602
+    ]
+  },
+  {
+    "label": "亚人女王 （守夜头目）",
+    "sourceLabel": "Demi-Human Queen (Night Boss)",
+    "npc": 41301010,
+    "ai": 41301010,
+    "maps": [
+      "m49_29_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      41309600,
+      41309601,
+      41309602
+    ]
+  },
+  {
+    "label": "唤灵蜗牛 （大教堂头目）",
+    "sourceLabel": "Spiritcaller Snail (Great Church Boss)",
+    "npc": 41402210,
+    "ai": 41402010,
+    "maps": [
+      "m52_42_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      41409600,
+      41409601,
+      41409602
+    ]
+  },
+  {
+    "label": "猎犬骑士 （封印监牢）",
+    "sourceLabel": "Bloodhound Knight (Evergaol)",
+    "npc": 42900010,
+    "ai": 42900010,
+    "maps": [
+      "m46_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      42909600,
+      42909601,
+      42909602
+    ]
+  },
+  {
+    "label": "杜鹃骑士 · 剑 （沼泽·组合头目）",
+    "sourceLabel": "Cuckoo Knight - Sword (Marsh Group Boss)",
+    "npc": 43520020,
+    "ai": 43520010,
+    "maps": [
+      "m50_03_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      43529600,
+      43529601,
+      43529602
+    ]
+  },
+  {
+    "label": "杜鹃骑士 · 矛 （沼泽·组合头目）",
+    "sourceLabel": "Cuckoo Knight - Spear (Marsh Group Boss)",
+    "npc": 43521020,
+    "ai": 43521010,
+    "maps": [
+      "m50_03_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      43529603,
+      43529604,
+      43529605
+    ]
+  },
+  {
+    "label": "罗德尔骑士 （守夜头目） · 行为编号 43531000",
+    "sourceLabel": "Leyndell Knight (Night Boss) · AI 43531000",
+    "npc": 43531110,
+    "ai": 43531000,
+    "maps": [
+      "m48_50_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      43539600,
+      43539601,
+      43539602
+    ]
+  },
+  {
+    "label": "罗德尔骑士 （守夜头目） · 行为编号 43531100",
+    "sourceLabel": "Leyndell Knight (Night Boss) · AI 43531100",
+    "npc": 43531110,
+    "ai": 43531100,
+    "maps": [
+      "m48_50_00_00",
+      "m48_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      43539603,
+      43539604,
+      43539605
+    ]
+  },
+  {
+    "label": "罗德尔骑士 （守夜·灵体）",
+    "sourceLabel": "Leyndell Knight (Night Boss Spirit)",
+    "npc": 43531400,
+    "ai": 43531100,
+    "maps": [
+      "m48_50_00_00",
+      "m48_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      43539606,
+      43539607,
+      43539608
+    ]
+  },
+  {
+    "label": "君王军骑士的战马 （守夜头目）",
+    "sourceLabel": "Lordsworn Knight's Horse (Night Boss)",
+    "npc": 43630010,
+    "ai": 43630000,
+    "maps": [
+      "m48_50_00_00",
+      "m48_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      43639600,
+      43639601,
+      43639602
+    ]
+  },
+  {
+    "label": "君王军骑士的战马 （守夜·灵体）",
+    "sourceLabel": "Lordsworn Knight's Horse (Night Boss Spirit)",
+    "npc": 43630400,
+    "ai": 43630000,
+    "maps": [
+      "m48_50_00_00",
+      "m48_60_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      43639603,
+      43639604,
+      43639605
+    ]
+  },
+  {
+    "label": "巨型螯虾 （大教堂头目）",
+    "sourceLabel": "Giant Crayfish (Great Church Boss)",
+    "npc": 44202010,
+    "ai": 44200030,
+    "maps": [
+      "m52_45_00_00",
+      "m52_46_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      44209600,
+      44209601,
+      44209602
+    ]
+  },
+  {
+    "label": "冰霜螯虾 （沼泽头目）",
+    "sourceLabel": "Frost Crayfish (Marsh Boss)",
+    "npc": 44203010,
+    "ai": 44200020,
+    "maps": [
+      "m50_02_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      44209603,
+      44209604,
+      44209605
+    ]
+  },
+  {
+    "label": "癫火米兰达花 （沼泽·组合头目）",
+    "sourceLabel": "Frenzied Miranda (Marsh Group Boss)",
+    "npc": 44800110,
+    "ai": 44800110,
+    "maps": [
+      "m50_05_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      44809600,
+      44809601,
+      44809602
+    ]
+  },
+  {
+    "label": "鲜血巨鸦 （废墟·组合头目）",
+    "sourceLabel": "Bloodbane Giant Crow (Ruins Group Boss)",
+    "npc": 45610010,
+    "ai": 45610010,
+    "maps": [
+      "m52_50_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      45619600,
+      45619601,
+      45619602
+    ]
+  },
+  {
+    "label": "巨型蚯蚓脸 （守夜头目）",
+    "sourceLabel": "Large Wormface (Night Boss)",
+    "npc": 45803010,
+    "ai": 45800010,
+    "maps": [
+      "m48_90_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      45809600,
+      45809601,
+      45809602
+    ]
+  },
+  {
+    "label": "山妖 · 仿身泪滴 （大教堂·组合头目）",
+    "sourceLabel": "Troll - Mimic Tear (Great Church Group Boss)",
+    "npc": 46000040,
+    "ai": 46000040,
+    "maps": [
+      "m52_46_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      46009600,
+      46009601,
+      46009602
+    ]
+  },
+  {
+    "label": "腐烂树灵 （野外头目） · 行为编号 46400020",
+    "sourceLabel": "Ulcerated Tree Spirit (Field Boss) · AI 46400020",
+    "npc": 46400010,
+    "ai": 46400020,
+    "maps": [
+      "m46_63_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      46409600,
+      46409601,
+      46409602
+    ]
+  },
+  {
+    "label": "腐烂树灵 （守夜头目）",
+    "sourceLabel": "Ulcerated Tree Spirit (Night Boss)",
+    "npc": 46400020,
+    "ai": 46400010,
+    "maps": [
+      "m49_90_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      46409603,
+      46409604,
+      46409605
+    ]
+  },
+  {
+    "label": "龙人士兵 （守夜头目）",
+    "sourceLabel": "Dragonkin Soldier (Night Boss)",
+    "npc": 46500010,
+    "ai": 46500010,
+    "maps": [
+      "m49_23_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      46509600,
+      46509601,
+      46509602
+    ]
+  },
+  {
+    "label": "龙人士兵 （封印监牢）",
+    "sourceLabel": "Dragonkin Soldier (Evergaol)",
+    "npc": 46500210,
+    "ai": 46500210,
+    "maps": [
+      "m46_70_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      46509603,
+      46509604,
+      46509605
+    ]
+  },
+  {
+    "label": "祖灵 （野外头目） · 行为编号 46700010",
+    "sourceLabel": "Ancestor Spirit (Field Boss) · AI 46700010",
+    "npc": 46700010,
+    "ai": 46700010,
+    "maps": [
+      "m46_64_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      46709600,
+      46709601,
+      46709602
+    ]
+  },
+  {
+    "label": "祖灵 （废墟头目）",
+    "sourceLabel": "Ancestor Spirit (Ruins Boss)",
+    "npc": 46705020,
+    "ai": 46700020,
+    "maps": [
+      "m52_55_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      46709603,
+      46709604,
+      46709605
+    ]
+  },
+  {
+    "label": "坠星兽物 （守夜头目）",
+    "sourceLabel": "Fallingstar Beast (Night Boss)",
+    "npc": 46809010,
+    "ai": 46800090,
+    "maps": [
+      "m49_20_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      46809600,
+      46809601,
+      46809602
+    ]
+  },
+  {
+    "label": "接肢君王 （守夜头目）",
+    "sourceLabel": "Grafted Monarch (Night Boss)",
+    "npc": 47509010,
+    "ai": 47500000,
+    "maps": [
+      "m49_10_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      47509600,
+      47509601,
+      47509602
+    ]
+  },
+  {
+    "label": "英雄石像鬼 （守夜头目）",
+    "sourceLabel": "Valiant Gargoyle (Night Boss)",
+    "npc": 47700020,
+    "ai": 47700010,
+    "maps": [
+      "m49_17_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      47709600,
+      47709601,
+      47709602
+    ]
+  },
+  {
+    "label": "鲜血君王蒙格 （守夜头目）",
+    "sourceLabel": "Lord of Blood / Mohg (Night Boss)",
+    "npc": 48000010,
+    "ai": 48000010,
+    "maps": [
+      "m52_10_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      48009600,
+      48009601,
+      48009602
+    ]
+  },
+  {
+    "label": "黄金树的化身 （野外头目） · 行为编号 48100010",
+    "sourceLabel": "Erdtree Avatar (Field Boss) · AI 48100010",
+    "npc": 48100010,
+    "ai": 48100010,
+    "maps": [
+      "m46_67_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      48109600,
+      48109601,
+      48109602
+    ]
+  },
+  {
+    "label": "恶兆猎人 （铁匠村·组合头目） · 行为编号 48200030",
+    "sourceLabel": "Omenkiller (Blacksmith Group Boss) · AI 48200030",
+    "npc": 48200010,
+    "ai": 48200030,
+    "maps": [
+      "m50_11_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      48209600,
+      48209601,
+      48209602
+    ]
+  },
+  {
+    "label": "恶兆猎人 （铁匠村·组合头目） · 行为编号 48200020",
+    "sourceLabel": "Omenkiller (Blacksmith Group Boss) · AI 48200020",
+    "npc": 48200010,
+    "ai": 48200020,
+    "maps": [
+      "m50_11_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      48209603,
+      48209604,
+      48209605
+    ]
+  },
+  {
+    "label": "熔岩土龙 （野外头目） · 行为编号 49100020",
+    "sourceLabel": "Magma Wyrm (Field Boss) · AI 49100020",
+    "npc": 49100190,
+    "ai": 49100020,
+    "maps": [
+      "m46_58_00_00",
+      "m46_76_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      49109600,
+      49109601,
+      49109602
+    ]
+  },
+  {
+    "label": "大土龙 （守夜头目）",
+    "sourceLabel": "Great Wyrm (Night Boss)",
+    "npc": 49110010,
+    "ai": 49100010,
+    "maps": [
+      "m49_18_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      49119600,
+      49119601,
+      49119602
+    ]
+  },
+  {
+    "label": "提比亚的唤声船 （守夜头目）",
+    "sourceLabel": "Tibia Mariner (Night Boss)",
+    "npc": 49500010,
+    "ai": 49500070,
+    "maps": [
+      "m47_70_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      49509600,
+      49509601,
+      49509602
+    ]
+  },
+  {
+    "label": "死之鸟 （守夜头目）",
+    "sourceLabel": "Death Rite Bird (Night Boss)",
+    "npc": 49801010,
+    "ai": 49800040,
+    "maps": [
+      "m49_21_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      49809600,
+      49809601,
+      49809602
+    ]
+  },
+  {
+    "label": "死之鸟 （最古老的封印监牢）",
+    "sourceLabel": "Death Rite Bird (The Oldest Gaol)",
+    "npc": 49801030,
+    "ai": 49800020,
+    "maps": [
+      "m46_80_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      49809603,
+      49809604,
+      49809605
+    ]
+  },
+  {
+    "label": "黄金河马 （守夜头目）",
+    "sourceLabel": "Golden Hippopotamus (Night Boss)",
+    "npc": 50110020,
+    "ai": 50110020,
+    "maps": [
+      "m49_25_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      50119600,
+      50119601,
+      50119602
+    ]
+  },
+  {
+    "label": "咒剑士 （废墟头目） · 行为编号 50400030",
+    "sourceLabel": "Curseblade (Ruins Boss) · AI 50400030",
+    "npc": 50400020,
+    "ai": 50400030,
+    "maps": [
+      "m52_52_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      50409600,
+      50409601,
+      50409602
+    ]
+  },
+  {
+    "label": "咒剑士 （废墟头目） · 行为编号 50400020",
+    "sourceLabel": "Curseblade (Ruins Boss) · AI 50400020",
+    "npc": 50400020,
+    "ai": 50400020,
+    "maps": [
+      "m60_42_36_60"
+    ],
+    "verified": false,
+    "spawnIds": [
+      50409603,
+      50409604,
+      50409605
+    ]
+  },
+  {
+    "label": "咒剑士 · 黑暗 （守夜·组合头目）",
+    "sourceLabel": "Curseblade - Darkness (Night Group Boss)",
+    "npc": 50400120,
+    "ai": 50400010,
+    "maps": [
+      "m52_00_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      50409606,
+      50409607,
+      50409608
+    ]
+  },
+  {
+    "label": "死骑士 · 双斧 （守夜头目）",
+    "sourceLabel": "Death Knight - Twinaxes (Night Boss)",
+    "npc": 50700010,
+    "ai": 50700010,
+    "maps": [
+      "m52_02_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      50709600,
+      50709601,
+      50709602
+    ]
+  },
+  {
+    "label": "死骑士 · 双斧 （铁匠村头目）",
+    "sourceLabel": "Death Knight - Twinaxes (Blacksmith Boss)",
+    "npc": 50700020,
+    "ai": 50700030,
+    "maps": [
+      "m50_10_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      50709603,
+      50709604,
+      50709605
+    ]
+  },
+  {
+    "label": "死骑士 · 长柄斧 （守夜头目）",
+    "sourceLabel": "Death Knight - Longhaft Axe (Night Boss)",
+    "npc": 50701010,
+    "ai": 50701010,
+    "maps": [
+      "m52_02_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      50709606,
+      50709607,
+      50709608
+    ]
+  },
+  {
+    "label": "血怪首领 （铁匠村头目）",
+    "sourceLabel": "Chief Bloodfiend (Blacksmith Boss)",
+    "npc": 50810010,
+    "ai": 50810010,
+    "maps": [
+      "m50_10_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      50819600,
+      50819601,
+      50819602
+    ]
+  },
+  {
+    "label": "血怪首领 （废墟头目）",
+    "sourceLabel": "Chief Bloodfiend (Ruins Boss)",
+    "npc": 50810020,
+    "ai": 50810020,
+    "maps": [
+      "m52_50_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      50819603,
+      50819604,
+      50819605
+    ]
+  },
+  {
+    "label": "紫皮血怪首领 （废墟头目）",
+    "sourceLabel": "Chief Purple Fiend (Ruins Boss)",
+    "npc": 50811010,
+    "ai": 50810030,
+    "maps": [
+      "m52_57_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      50819606,
+      50819607,
+      50819608
+    ]
+  },
+  {
+    "label": "大型蜘蛛蝎 （沼泽·组合头目）",
+    "sourceLabel": "Large Spider Scorpion (Marsh Group Boss)",
+    "npc": 51920010,
+    "ai": 51920010,
+    "maps": [
+      "m50_01_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      51929600,
+      51929601,
+      51929602
+    ]
+  },
+  {
+    "label": "大型蜘蛛蝎 （废墟·组合头目）",
+    "sourceLabel": "Large Spider Scorpion (Ruins Group Boss)",
+    "npc": 51920020,
+    "ai": 51920020,
+    "maps": [
+      "m52_52_00_00",
+      "m60_42_36_60"
+    ],
+    "verified": false,
+    "spawnIds": [
+      51929603,
+      51929604,
+      51929605
+    ]
+  },
+  {
+    "label": "神鸟战士 （铁匠村头目）",
+    "sourceLabel": "Divine Bird Warrior (Blacksmith Boss)",
+    "npc": 52500120,
+    "ai": 52500120,
+    "maps": [
+      "m50_10_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      52509603,
+      52509604,
+      52509605
+    ]
+  },
+  {
+    "label": "神兽战士 · 雷 （东侧地下要塞头目）",
+    "sourceLabel": "Divine Beast Warrior - Lightning (Eastern Underground Fort Boss)",
+    "npc": 52501210,
+    "ai": 52501040,
+    "maps": [
+      "m53_68_00_00",
+      "m60_42_36_60"
+    ],
+    "verified": false,
+    "spawnIds": [
+      52509606,
+      52509607,
+      52509608
+    ]
+  },
+  {
+    "label": "神兽战士 · 雷 （守夜·组合头目）",
+    "sourceLabel": "Divine Beast Warrior - Lightning (Night Group Boss)",
+    "npc": 52501220,
+    "ai": 52501020,
+    "maps": [
+      "m52_00_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      52509609,
+      52509610,
+      52509611
+    ]
+  },
+  {
+    "label": "年长拷问官 （大教堂头目）",
+    "sourceLabel": "Elder Inquisitor (Great Church Boss)",
+    "npc": 53120010,
+    "ai": 53120000,
+    "maps": [
+      "m52_40_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      53129600,
+      53129601,
+      53129602
+    ]
+  },
+  {
+    "label": "肥胖拷问官 （大教堂头目）",
+    "sourceLabel": "Fat Inquisitor (Great Church Boss)",
+    "npc": 53200010,
+    "ai": 53200000,
+    "maps": [
+      "m52_40_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      53209600,
+      53209601,
+      53209602
+    ]
+  },
+  {
+    "label": "亚人剑圣 （守夜头目）",
+    "sourceLabel": "Demi-Human Swordmaster (Night Boss)",
+    "npc": 58100910,
+    "ai": 58100010,
+    "maps": [
+      "m49_29_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      58109600,
+      58109601,
+      58109602
+    ]
+  },
+  {
+    "label": "巨型红熊 （守夜头目）",
+    "sourceLabel": "Great Red Bear (Night Boss)",
+    "npc": 58200010,
+    "ai": 58200010,
+    "maps": [
+      "m52_01_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      58209600,
+      58209601,
+      58209602
+    ]
+  },
+  {
+    "label": "骑士亚尔特留斯 （守夜头目）",
+    "sourceLabel": "Knight Artorias (Night Boss)",
+    "npc": 77200010,
+    "ai": 77200010,
+    "maps": [
+      "m52_12_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      77209600,
+      77209601,
+      77209602
+    ]
+  },
+  {
+    "label": "洞底恶魔 （守夜头目）",
+    "sourceLabel": "Demon from Below (Night Boss)",
+    "npc": 79300010,
+    "ai": 79300010,
+    "maps": [
+      "m52_03_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      79309600,
+      79309601,
+      79309602
+    ]
+  },
+  {
+    "label": "负伤恶魔 （守夜头目）",
+    "sourceLabel": "Demon in Pain (Night Boss)",
+    "npc": 79300110,
+    "ai": 79300010,
+    "maps": [
+      "m52_03_00_00"
+    ],
+    "verified": false,
+    "spawnIds": [
+      79309603,
+      79309604,
+      79309605
+    ]
+  }
+]

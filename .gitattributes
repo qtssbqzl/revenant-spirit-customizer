@@ -1,0 +1,6 @@
+* text=auto
+# Preserve the original release profiles, launch scripts and license text.
+native/Bridge.cpp -text whitespace=cr-at-eol,-blank-at-eof
+profiles/*.cmd -text whitespace=cr-at-eol,-blank-at-eof
+profiles/*.me3 -text whitespace=cr-at-eol,-blank-at-eof
+third-party/*LICENSE* -text whitespace=cr-at-eol

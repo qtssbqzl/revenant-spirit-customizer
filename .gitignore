@@ -1,0 +1,31 @@
+# build and tooling
+/build/
+/out/
+/.vs/
+/.idea/
+CMakeUserPresets.json
+*.obj
+*.pdb
+*.dll
+*.exe
+*.lib
+*.exp
+*.zip
+*.7z
+*.log
+*.sl2
+*.co2
+*.bak
+*.ini
+# game resource packages and extracted assets
+/CrucibleKnight/
+/mod/
+/me3/
+/SeamlessCoop/
+*.dcx
+*.bin
+*.wem
+*.bnk
+# locally generated diagnostic data
+/analysis/player-*.txt
+/analysis/*test*.log
